@@ -35,7 +35,7 @@ Everything else (`news`, `grade`, `discussion`, `calendar`, `due`,
 ## Quickstart
 
 ```sh
-go install https://github.com/IamCoder18/schooltools@main
+go install github.com/IamCoder18/schooltools@main
 ```
 
 1. Create a `.env` in your working directory:
